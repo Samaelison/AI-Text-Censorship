@@ -1,0 +1,10 @@
+{
+  "name": "safety-data-first",
+  "version": "0.1.0",
+  "private": true,
+  "description": "SafetyDataFirst (SDF) local-first Chrome Extension MVP.",
+  "scripts": {
+    "test": "node tests/run-scanner-tests.js"
+  },
+  "devDependencies": {}
+}

@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "SafetyDataFirst",
+  "short_name": "SDF",
+  "version": "0.1.0",
+  "description": "Local-first sensitive data check for AI chats.",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://chatgpt.com/*",
+    "https://chat.openai.com/*"
+  ],
+  "action": {
+    "default_title": "SafetyDataFirst",
+    "default_popup": "src/popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://chatgpt.com/*",
+        "https://chat.openai.com/*"
+      ],
+      "js": [
+        "src/scanner.js",
+        "src/contentScript.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

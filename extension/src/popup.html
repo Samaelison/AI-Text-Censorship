@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SafetyDataFirst</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="popup">
+      <header>
+        <p class="eyebrow">SafetyDataFirst</p>
+        <h1>Local AI prompt privacy</h1>
+      </header>
+
+      <label class="toggle">
+        <input id="enabled" type="checkbox">
+        <span>
+          <strong>Enable on supported AI sites</strong>
+          <small>Scanning starts only after clicking the floating icon.</small>
+        </span>
+      </label>
+
+      <section>
+        <h2>Privacy promise</h2>
+        <ul>
+          <li>Prompt scanning happens locally.</li>
+          <li>Your prompt is not sent to our backend.</li>
+          <li>You choose what to clean.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Supported in v0.1</h2>
+        <p>ChatGPT on <code>chatgpt.com</code>.</p>
+      </section>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
