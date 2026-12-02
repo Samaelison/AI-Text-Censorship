@@ -59,7 +59,4 @@ Implemented: ChatGPT integration, local scanning, finding review, selected repla
 
 Not implemented: other AI-site adapters, a backend or accounts, team features, automated DOM tests, release packaging, and company confidential-keyword detection.
 
-## License
-
-See the `LICENSE` file at the repository root.
 
